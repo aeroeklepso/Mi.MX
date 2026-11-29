@@ -106530,12 +106530,6 @@
   <channel id="EVENTOS_VIP__Evento_____Jap_n__F__vs_Brasil__F____Partido_internacional_____23_55_1">
     <display-name>Evento | ◘ Japón (F) vs Brasil (F) ◘ Partido internacional ◘ | 23:55</display-name>
   </channel>
-  <channel id="EVENTOS_VIP__Evento_____LigaPro___Macar__vs_LDU_Quito___14_00_1">
-    <display-name>Evento | - LigaPro - Macará vs LDU Quito | 14:00</display-name>
-  </channel>
-  <channel id="EVENTOS_VIP__Evento_____LigaPro___Barcelona_vs_Aucas___16_30_1">
-    <display-name>Evento | - LigaPro - Barcelona vs Aucas | 16:30</display-name>
-  </channel>
   <programme start="20261128060000" stop="20261129010000" channel="EVENTOS_VIP__Evento_____Charros_de_Jalisco_vs_Venados_de_Mazatl_n___LMP_____19_00_1">
     <title>Próximamente | 19:00 | ◘ Charros de Jalisco vs Venados de Mazatlán ◘ LMP ◘</title>
   </programme>
@@ -107111,24 +107105,6 @@
   </programme>
   <programme start="20261129085500" stop="20261129055959" channel="EVENTOS_VIP__Evento_____Jap_n__F__vs_Brasil__F____Partido_internacional_____23_55_1">
     <title>Finalizado | ◘ Japón (F) vs Brasil (F) ◘ Partido internacional ◘</title>
-  </programme>
-  <programme start="20261128060000" stop="20261128200000" channel="EVENTOS_VIP__Evento_____LigaPro___Macar__vs_LDU_Quito___14_00_1">
-    <title>Próximamente | 14:00 | - LigaPro - Macará vs LDU Quito</title>
-  </programme>
-  <programme start="20261128200000" stop="20261128230000" channel="EVENTOS_VIP__Evento_____LigaPro___Macar__vs_LDU_Quito___14_00_1">
-    <title>⌾ En vivo | 14:00 | - LigaPro - Macará vs LDU Quito</title>
-  </programme>
-  <programme start="20261128230000" stop="20261129055959" channel="EVENTOS_VIP__Evento_____LigaPro___Macar__vs_LDU_Quito___14_00_1">
-    <title>Finalizado | - LigaPro - Macará vs LDU Quito</title>
-  </programme>
-  <programme start="20261128060000" stop="20261128223000" channel="EVENTOS_VIP__Evento_____LigaPro___Barcelona_vs_Aucas___16_30_1">
-    <title>Próximamente | 16:30 | - LigaPro - Barcelona vs Aucas</title>
-  </programme>
-  <programme start="20261128223000" stop="20261129013000" channel="EVENTOS_VIP__Evento_____LigaPro___Barcelona_vs_Aucas___16_30_1">
-    <title>⌾ En vivo | 16:30 | - LigaPro - Barcelona vs Aucas</title>
-  </programme>
-  <programme start="20261129013000" stop="20261129055959" channel="EVENTOS_VIP__Evento_____LigaPro___Barcelona_vs_Aucas___16_30_1">
-    <title>Finalizado | - LigaPro - Barcelona vs Aucas</title>
   </programme>
 </tv>
 
