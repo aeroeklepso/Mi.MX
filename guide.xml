@@ -106041,8 +106041,8 @@
   <channel id="EVENTOS_VIP__Evento_____Vasco_da_Gama_vs_Vit_ria___Brasileir_o_____19_30_1">
     <display-name>Evento | ◘ Vasco da Gama vs Vitória ◘ Brasileirão ◘ | 19:30</display-name>
   </channel>
-  <channel id="EVENTOS_VIP__Evento_____CS_Cartagin_s_vs_LD_Alajuelense___Concacaf_Central_American_Cup______20_00_1">
-    <display-name>Evento | ◘ CS Cartaginés vs LD Alajuelense ◘ Concacaf Central American Cup ◘◘ | 20:00</display-name>
+  <channel id="EVENTOS_VIP__Evento_____CS_Cartagin_s_vs_LD_Alajuelense___Concacaf_Central_American_Cup____OP_1___20_00_1">
+    <display-name>Evento | ◘ CS Cartaginés vs LD Alajuelense ◘ Concacaf Central American Cup ◘◘ OP 1 | 20:00</display-name>
   </channel>
   <channel id="EVENTOS_VIP__Evento_____UPNFM_vs_Motagua___Liga_HN_____20_00_1">
     <display-name>Evento | ◘ UPNFM vs Motagua ◘ Liga HN ◘ | 20:00</display-name>
@@ -106052,6 +106052,9 @@
   </channel>
   <channel id="EVENTOS_VIP__Evento_____Guast_vs_oya_vs__Xelaj____Liga_GT_____21_00_1">
     <display-name>Evento | ◘ Guast vs oya vs. Xelajú ◘ Liga GT ◘ | 21:00</display-name>
+  </channel>
+  <channel id="EVENTOS_VIP__Evento_____CS_Cartagin_s_vs_LD_Alajuelense___Concacaf_Central_American_Cup____OP_2___20_00_1">
+    <display-name>Evento | ◘ CS Cartaginés vs LD Alajuelense ◘ Concacaf Central American Cup ◘◘ OP 2 | 20:00</display-name>
   </channel>
   <programme start="20261202000000 -0600" stop="20261202210500 -0600" channel="EVENTOS_VIP__Evento_____Tom_vs_eros_de_Culiac_n_vs__Yaquis_de_Ciudad_Obreg_n___LMP_____21_05_1">
     <title>Próximamente | 21:05 | ◘ Tom vs eros de Culiacán vs. Yaquis de Ciudad Obregón ◘ LMP ◘</title>
@@ -106818,14 +106821,14 @@
   <programme start="20261202223000 -0600" stop="20261202235959 -0600" channel="EVENTOS_VIP__Evento_____Vasco_da_Gama_vs_Vit_ria___Brasileir_o_____19_30_1">
     <title>Finalizado | ◘ Vasco da Gama vs Vitória ◘ Brasileirão ◘</title>
   </programme>
-  <programme start="20261202000000 -0600" stop="20261202200000 -0600" channel="EVENTOS_VIP__Evento_____CS_Cartagin_s_vs_LD_Alajuelense___Concacaf_Central_American_Cup______20_00_1">
-    <title>Próximamente | 20:00 | ◘ CS Cartaginés vs LD Alajuelense ◘ Concacaf Central American Cup ◘◘</title>
+  <programme start="20261202000000 -0600" stop="20261202200000 -0600" channel="EVENTOS_VIP__Evento_____CS_Cartagin_s_vs_LD_Alajuelense___Concacaf_Central_American_Cup____OP_1___20_00_1">
+    <title>Próximamente | 20:00 | ◘ CS Cartaginés vs LD Alajuelense ◘ Concacaf Central American Cup ◘◘ OP 1</title>
   </programme>
-  <programme start="20261202200000 -0600" stop="20261202230000 -0600" channel="EVENTOS_VIP__Evento_____CS_Cartagin_s_vs_LD_Alajuelense___Concacaf_Central_American_Cup______20_00_1">
-    <title>⌾ En vivo | 20:00 | ◘ CS Cartaginés vs LD Alajuelense ◘ Concacaf Central American Cup ◘◘</title>
+  <programme start="20261202200000 -0600" stop="20261202230000 -0600" channel="EVENTOS_VIP__Evento_____CS_Cartagin_s_vs_LD_Alajuelense___Concacaf_Central_American_Cup____OP_1___20_00_1">
+    <title>⌾ En vivo | 20:00 | ◘ CS Cartaginés vs LD Alajuelense ◘ Concacaf Central American Cup ◘◘ OP 1</title>
   </programme>
-  <programme start="20261202230000 -0600" stop="20261202235959 -0600" channel="EVENTOS_VIP__Evento_____CS_Cartagin_s_vs_LD_Alajuelense___Concacaf_Central_American_Cup______20_00_1">
-    <title>Finalizado | ◘ CS Cartaginés vs LD Alajuelense ◘ Concacaf Central American Cup ◘◘</title>
+  <programme start="20261202230000 -0600" stop="20261202235959 -0600" channel="EVENTOS_VIP__Evento_____CS_Cartagin_s_vs_LD_Alajuelense___Concacaf_Central_American_Cup____OP_1___20_00_1">
+    <title>Finalizado | ◘ CS Cartaginés vs LD Alajuelense ◘ Concacaf Central American Cup ◘◘ OP 1</title>
   </programme>
   <programme start="20261202000000 -0600" stop="20261202200000 -0600" channel="EVENTOS_VIP__Evento_____UPNFM_vs_Motagua___Liga_HN_____20_00_1">
     <title>Próximamente | 20:00 | ◘ UPNFM vs Motagua ◘ Liga HN ◘</title>
@@ -106853,6 +106856,15 @@
   </programme>
   <programme start="20261203000000 -0600" stop="20261202235959 -0600" channel="EVENTOS_VIP__Evento_____Guast_vs_oya_vs__Xelaj____Liga_GT_____21_00_1">
     <title>Finalizado | ◘ Guast vs oya vs. Xelajú ◘ Liga GT ◘</title>
+  </programme>
+  <programme start="20261202000000 -0600" stop="20261202200000 -0600" channel="EVENTOS_VIP__Evento_____CS_Cartagin_s_vs_LD_Alajuelense___Concacaf_Central_American_Cup____OP_2___20_00_1">
+    <title>Próximamente | 20:00 | ◘ CS Cartaginés vs LD Alajuelense ◘ Concacaf Central American Cup ◘◘ OP 2</title>
+  </programme>
+  <programme start="20261202200000 -0600" stop="20261202230000 -0600" channel="EVENTOS_VIP__Evento_____CS_Cartagin_s_vs_LD_Alajuelense___Concacaf_Central_American_Cup____OP_2___20_00_1">
+    <title>⌾ En vivo | 20:00 | ◘ CS Cartaginés vs LD Alajuelense ◘ Concacaf Central American Cup ◘◘ OP 2</title>
+  </programme>
+  <programme start="20261202230000 -0600" stop="20261202235959 -0600" channel="EVENTOS_VIP__Evento_____CS_Cartagin_s_vs_LD_Alajuelense___Concacaf_Central_American_Cup____OP_2___20_00_1">
+    <title>Finalizado | ◘ CS Cartaginés vs LD Alajuelense ◘ Concacaf Central American Cup ◘◘ OP 2</title>
   </programme>
 </tv>
 
