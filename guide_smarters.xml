@@ -105867,9 +105867,6 @@
   <channel id="EVENTOS_VIP__Evento_____Leones_de_Ponce_vs_Gigantes_de_Carolina___LBPRC_____18_21_1">
     <display-name>Evento | ◘ Leones de Ponce vs Gigantes de Carolina ◘ LBPRC ◘ | 18:21</display-name>
   </channel>
-  <channel id="EVENTOS_VIP__Evento_____RPI_vs_Union___NCAA_Women_s_Hockey______11_00_1">
-    <display-name>Evento | ◘ RPI vs Union ◘ NCAA Women's Hockey ◘◘ | 11:00</display-name>
-  </channel>
   <channel id="EVENTOS_VIP__Evento_____Boston_College_vs_Georgia___NCAA_Men_s_Basketball______17_00_1">
     <display-name>Evento | ◘ Boston College vs Georgia ◘ NCAA Men's Basketball ◘◘ | 17:00</display-name>
   </channel>
@@ -106190,15 +106187,6 @@
   </programme>
   <programme start="20261202032100" stop="20261202055959" channel="EVENTOS_VIP__Evento_____Leones_de_Ponce_vs_Gigantes_de_Carolina___LBPRC_____18_21_1">
     <title>Finalizado | ◘ Leones de Ponce vs Gigantes de Carolina ◘ LBPRC ◘</title>
-  </programme>
-  <programme start="20261201060000" stop="20261201170000" channel="EVENTOS_VIP__Evento_____RPI_vs_Union___NCAA_Women_s_Hockey______11_00_1">
-    <title>Próximamente | 11:00 | ◘ RPI vs Union ◘ NCAA Women's Hockey ◘◘</title>
-  </programme>
-  <programme start="20261201170000" stop="20261201200000" channel="EVENTOS_VIP__Evento_____RPI_vs_Union___NCAA_Women_s_Hockey______11_00_1">
-    <title>⌾ En vivo | 11:00 | ◘ RPI vs Union ◘ NCAA Women's Hockey ◘◘</title>
-  </programme>
-  <programme start="20261201200000" stop="20261202055959" channel="EVENTOS_VIP__Evento_____RPI_vs_Union___NCAA_Women_s_Hockey______11_00_1">
-    <title>Finalizado | ◘ RPI vs Union ◘ NCAA Women's Hockey ◘◘</title>
   </programme>
   <programme start="20261201060000" stop="20261201230000" channel="EVENTOS_VIP__Evento_____Boston_College_vs_Georgia___NCAA_Men_s_Basketball______17_00_1">
     <title>Próximamente | 17:00 | ◘ Boston College vs Georgia ◘ NCAA Men's Basketball ◘◘</title>
