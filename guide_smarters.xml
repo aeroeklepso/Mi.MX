@@ -101763,9 +101763,6 @@
   <channel id="EVENTOS_VIP__Evento_____La_Ensenada_GreenArmor_vs_Don_Ercole_Larrainvial___Palermo_Open______11_50_1">
     <display-name>Evento | ◘ La Ensenada GreenArmor vs Don Ercole Larrainvial ◘ Palermo Open ◘◘ | 11:50</display-name>
   </channel>
-  <channel id="EVENTOS_VIP__Evento_____Frosinone_vs_Inter___Serie_A______11_55_1">
-    <display-name>Evento | ◘ Frosinone vs Inter ◘ Serie A ◘◘ | 11:55</display-name>
-  </channel>
   <channel id="EVENTOS_VIP__Evento_____Dover_vs_hletic_vs__Leicester_City___FA_Cup______12_00_1">
     <display-name>Evento | ◘ Dover vs hletic vs. Leicester City ◘ FA Cup ◘◘ | 12:00</display-name>
   </channel>
@@ -101783,9 +101780,6 @@
   </channel>
   <channel id="EVENTOS_VIP__Evento_____Nottingham_Forest_vs_Brighton___Hove_Albion___Premier_League_____12_30_1">
     <display-name>Evento | ◘ Nottingham Forest vs Brighton &amp; Hove Albion ◘ Premier League ◘ | 12:30</display-name>
-  </channel>
-  <channel id="EVENTOS_VIP__Evento_____Santa_Clara_vs_Porto___Primeira_Liga_____13_00_1">
-    <display-name>Evento | ◘ Santa Clara vs Porto ◘ Primeira Liga ◘ | 13:00</display-name>
   </channel>
   <channel id="EVENTOS_VIP__Evento_____AZ_vs_PSV___Eredivisie______13_50_1">
     <display-name>Evento | ◘ AZ vs PSV ◘ Eredivisie ◘◘ | 13:50</display-name>
@@ -101879,6 +101873,15 @@
   </channel>
   <channel id="Evento_UFC__UFC___UFC_FIGHT_NIGHT__ADESANYA_vs_KOPYLOV_MULTIVIEW___12_00_1">
     <display-name>UFC | UFC FIGHT NIGHT: ADESANYA vs KOPYLOV MULTIVIEW | 12:00</display-name>
+  </channel>
+  <channel id="EVENTOS_VIP__Evento_____LigaPro___LDU_vs_independiente_del_valle___16_30_1">
+    <display-name>Evento | - LigaPro - LDU vs independiente del valle | 16:30</display-name>
+  </channel>
+  <channel id="EVENTOS_VIP__Evento_____LigaPro___Manta_vs_Muchuc_Runa___14_00_1">
+    <display-name>Evento | - LigaPro - Manta vs Muchuc Runa | 14:00</display-name>
+  </channel>
+  <channel id="EVENTOS_VIP__Evento_____LigaPro___Aucas_vs_U_Cat_lica___16_30_1">
+    <display-name>Evento | - LigaPro - Aucas vs U.Católica | 16:30</display-name>
   </channel>
   <channel id="EVENTOS_VIP__Evento_____David_Benavidez_vs_Michal_Cieslak___Boxeo______20_00_1">
     <display-name>Evento | ◘ David Benavidez vs Michal Cieslak ◘ Boxeo ◘◘ | 20:00</display-name>
@@ -102579,15 +102582,6 @@
   <programme start="20261205205000" stop="20261206055959" channel="EVENTOS_VIP__Evento_____La_Ensenada_GreenArmor_vs_Don_Ercole_Larrainvial___Palermo_Open______11_50_1">
     <title>Finalizado | ◘ La Ensenada GreenArmor vs Don Ercole Larrainvial ◘ Palermo Open ◘◘</title>
   </programme>
-  <programme start="20261205060000" stop="20261205175500" channel="EVENTOS_VIP__Evento_____Frosinone_vs_Inter___Serie_A______11_55_1">
-    <title>Próximamente | 11:55 | ◘ Frosinone vs Inter ◘ Serie A ◘◘</title>
-  </programme>
-  <programme start="20261205175500" stop="20261205205500" channel="EVENTOS_VIP__Evento_____Frosinone_vs_Inter___Serie_A______11_55_1">
-    <title>⌾ En vivo | 11:55 | ◘ Frosinone vs Inter ◘ Serie A ◘◘</title>
-  </programme>
-  <programme start="20261205205500" stop="20261206055959" channel="EVENTOS_VIP__Evento_____Frosinone_vs_Inter___Serie_A______11_55_1">
-    <title>Finalizado | ◘ Frosinone vs Inter ◘ Serie A ◘◘</title>
-  </programme>
   <programme start="20261205060000" stop="20261205180000" channel="EVENTOS_VIP__Evento_____Dover_vs_hletic_vs__Leicester_City___FA_Cup______12_00_1">
     <title>Próximamente | 12:00 | ◘ Dover vs hletic vs. Leicester City ◘ FA Cup ◘◘</title>
   </programme>
@@ -102641,15 +102635,6 @@
   </programme>
   <programme start="20261205213000" stop="20261206055959" channel="EVENTOS_VIP__Evento_____Nottingham_Forest_vs_Brighton___Hove_Albion___Premier_League_____12_30_1">
     <title>Finalizado | ◘ Nottingham Forest vs Brighton &amp; Hove Albion ◘ Premier League ◘</title>
-  </programme>
-  <programme start="20261205060000" stop="20261205190000" channel="EVENTOS_VIP__Evento_____Santa_Clara_vs_Porto___Primeira_Liga_____13_00_1">
-    <title>Próximamente | 13:00 | ◘ Santa Clara vs Porto ◘ Primeira Liga ◘</title>
-  </programme>
-  <programme start="20261205190000" stop="20261205220000" channel="EVENTOS_VIP__Evento_____Santa_Clara_vs_Porto___Primeira_Liga_____13_00_1">
-    <title>⌾ En vivo | 13:00 | ◘ Santa Clara vs Porto ◘ Primeira Liga ◘</title>
-  </programme>
-  <programme start="20261205220000" stop="20261206055959" channel="EVENTOS_VIP__Evento_____Santa_Clara_vs_Porto___Primeira_Liga_____13_00_1">
-    <title>Finalizado | ◘ Santa Clara vs Porto ◘ Primeira Liga ◘</title>
   </programme>
   <programme start="20261205060000" stop="20261205195000" channel="EVENTOS_VIP__Evento_____AZ_vs_PSV___Eredivisie______13_50_1">
     <title>Próximamente | 13:50 | ◘ AZ vs PSV ◘ Eredivisie ◘◘</title>
@@ -102929,6 +102914,33 @@
   </programme>
   <programme start="20261205210000" stop="20261206055959" channel="Evento_UFC__UFC___UFC_FIGHT_NIGHT__ADESANYA_vs_KOPYLOV_MULTIVIEW___12_00_1">
     <title>Finalizado | UFC FIGHT NIGHT: ADESANYA vs KOPYLOV MULTIVIEW</title>
+  </programme>
+  <programme start="20261205060000" stop="20261205223000" channel="EVENTOS_VIP__Evento_____LigaPro___LDU_vs_independiente_del_valle___16_30_1">
+    <title>Próximamente | 16:30 | - LigaPro - LDU vs independiente del valle</title>
+  </programme>
+  <programme start="20261205223000" stop="20261206013000" channel="EVENTOS_VIP__Evento_____LigaPro___LDU_vs_independiente_del_valle___16_30_1">
+    <title>⌾ En vivo | 16:30 | - LigaPro - LDU vs independiente del valle</title>
+  </programme>
+  <programme start="20261206013000" stop="20261206055959" channel="EVENTOS_VIP__Evento_____LigaPro___LDU_vs_independiente_del_valle___16_30_1">
+    <title>Finalizado | - LigaPro - LDU vs independiente del valle</title>
+  </programme>
+  <programme start="20261205060000" stop="20261205200000" channel="EVENTOS_VIP__Evento_____LigaPro___Manta_vs_Muchuc_Runa___14_00_1">
+    <title>Próximamente | 14:00 | - LigaPro - Manta vs Muchuc Runa</title>
+  </programme>
+  <programme start="20261205200000" stop="20261205230000" channel="EVENTOS_VIP__Evento_____LigaPro___Manta_vs_Muchuc_Runa___14_00_1">
+    <title>⌾ En vivo | 14:00 | - LigaPro - Manta vs Muchuc Runa</title>
+  </programme>
+  <programme start="20261205230000" stop="20261206055959" channel="EVENTOS_VIP__Evento_____LigaPro___Manta_vs_Muchuc_Runa___14_00_1">
+    <title>Finalizado | - LigaPro - Manta vs Muchuc Runa</title>
+  </programme>
+  <programme start="20261205060000" stop="20261205223000" channel="EVENTOS_VIP__Evento_____LigaPro___Aucas_vs_U_Cat_lica___16_30_1">
+    <title>Próximamente | 16:30 | - LigaPro - Aucas vs U.Católica</title>
+  </programme>
+  <programme start="20261205223000" stop="20261206013000" channel="EVENTOS_VIP__Evento_____LigaPro___Aucas_vs_U_Cat_lica___16_30_1">
+    <title>⌾ En vivo | 16:30 | - LigaPro - Aucas vs U.Católica</title>
+  </programme>
+  <programme start="20261206013000" stop="20261206055959" channel="EVENTOS_VIP__Evento_____LigaPro___Aucas_vs_U_Cat_lica___16_30_1">
+    <title>Finalizado | - LigaPro - Aucas vs U.Católica</title>
   </programme>
   <programme start="20261205060000" stop="20261206020000" channel="EVENTOS_VIP__Evento_____David_Benavidez_vs_Michal_Cieslak___Boxeo______20_00_1">
     <title>Próximamente | 20:00 | ◘ David Benavidez vs Michal Cieslak ◘ Boxeo ◘◘</title>
