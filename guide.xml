@@ -101634,6 +101634,15 @@
   <channel id="EVENTOS_VIP__Evento_____LigaPro___Aucas_vs_U_Cat_lica___16_30_1">
     <display-name>Evento | - LigaPro - Aucas vs U.Católica | 16:30</display-name>
   </channel>
+  <channel id="EVENTOS_VIP__Evento_____NCAA_Football___North_Texas_vs_UTSA___20_00_1">
+    <display-name>Evento | - NCAA Football - North Texas vs UTSA | 20:00</display-name>
+  </channel>
+  <channel id="EVENTOS_VIP__Evento_____NCAA_Football___UCLA_vs_Indiana___20_00_1">
+    <display-name>Evento | - NCAA Football - UCLA vs Indiana | 20:00</display-name>
+  </channel>
+  <channel id="EVENTOS_VIP__Evento_____NCAA_Football___Northern_Arizona_vs_South_Dakota___22_00_1">
+    <display-name>Evento | - NCAA Football - Northern Arizona vs South Dakota | 22:00</display-name>
+  </channel>
   <channel id="EVENTOS_VIP__Evento_____David_Benavidez_vs_Michal_Cieslak___Boxeo______20_00_1">
     <display-name>Evento | ◘ David Benavidez vs Michal Cieslak ◘ Boxeo ◘◘ | 20:00</display-name>
   </channel>
@@ -101945,6 +101954,33 @@
   </programme>
   <programme start="20261205193000 -0600" stop="20261205235959 -0600" channel="EVENTOS_VIP__Evento_____LigaPro___Aucas_vs_U_Cat_lica___16_30_1">
     <title>Finalizado | - LigaPro - Aucas vs U.Católica</title>
+  </programme>
+  <programme start="20261205000000 -0600" stop="20261205200000 -0600" channel="EVENTOS_VIP__Evento_____NCAA_Football___North_Texas_vs_UTSA___20_00_1">
+    <title>Próximamente | 20:00 | - NCAA Football - North Texas vs UTSA</title>
+  </programme>
+  <programme start="20261205200000 -0600" stop="20261205230000 -0600" channel="EVENTOS_VIP__Evento_____NCAA_Football___North_Texas_vs_UTSA___20_00_1">
+    <title>⌾ En vivo | 20:00 | - NCAA Football - North Texas vs UTSA</title>
+  </programme>
+  <programme start="20261205230000 -0600" stop="20261205235959 -0600" channel="EVENTOS_VIP__Evento_____NCAA_Football___North_Texas_vs_UTSA___20_00_1">
+    <title>Finalizado | - NCAA Football - North Texas vs UTSA</title>
+  </programme>
+  <programme start="20261205000000 -0600" stop="20261205200000 -0600" channel="EVENTOS_VIP__Evento_____NCAA_Football___UCLA_vs_Indiana___20_00_1">
+    <title>Próximamente | 20:00 | - NCAA Football - UCLA vs Indiana</title>
+  </programme>
+  <programme start="20261205200000 -0600" stop="20261205230000 -0600" channel="EVENTOS_VIP__Evento_____NCAA_Football___UCLA_vs_Indiana___20_00_1">
+    <title>⌾ En vivo | 20:00 | - NCAA Football - UCLA vs Indiana</title>
+  </programme>
+  <programme start="20261205230000 -0600" stop="20261205235959 -0600" channel="EVENTOS_VIP__Evento_____NCAA_Football___UCLA_vs_Indiana___20_00_1">
+    <title>Finalizado | - NCAA Football - UCLA vs Indiana</title>
+  </programme>
+  <programme start="20261205000000 -0600" stop="20261205220000 -0600" channel="EVENTOS_VIP__Evento_____NCAA_Football___Northern_Arizona_vs_South_Dakota___22_00_1">
+    <title>Próximamente | 22:00 | - NCAA Football - Northern Arizona vs South Dakota</title>
+  </programme>
+  <programme start="20261205220000 -0600" stop="20261206010000 -0600" channel="EVENTOS_VIP__Evento_____NCAA_Football___Northern_Arizona_vs_South_Dakota___22_00_1">
+    <title>⌾ En vivo | 22:00 | - NCAA Football - Northern Arizona vs South Dakota</title>
+  </programme>
+  <programme start="20261206010000 -0600" stop="20261205235959 -0600" channel="EVENTOS_VIP__Evento_____NCAA_Football___Northern_Arizona_vs_South_Dakota___22_00_1">
+    <title>Finalizado | - NCAA Football - Northern Arizona vs South Dakota</title>
   </programme>
   <programme start="20261205000000 -0600" stop="20261205200000 -0600" channel="EVENTOS_VIP__Evento_____David_Benavidez_vs_Michal_Cieslak___Boxeo______20_00_1">
     <title>Próximamente | 20:00 | ◘ David Benavidez vs Michal Cieslak ◘ Boxeo ◘◘</title>
