@@ -101835,14 +101835,14 @@
   <channel id="Evento_LigaMX__LigaMX_____Guadalajara_vs_Monterrey___Liga_MX_____20_07_1">
     <display-name>LigaMX | ◘ Guadalajara vs Monterrey ◘ Liga MX ◘ | 20:07</display-name>
   </channel>
-  <channel id="EVENTOS_VIP__Evento_____Soccer_Deportivo_Cuenca_vs_Delfin___11_00_1">
-    <display-name>Evento | · Soccer Deportivo Cuenca vs Delfin | 11:00</display-name>
+  <channel id="EVENTOS_VIP__Evento_____Deportivo_Cuenca_vs_Delfin___LigaPro___11_00_1">
+    <display-name>Evento | · Deportivo Cuenca vs Delfin - LigaPro | 11:00</display-name>
   </channel>
-  <channel id="EVENTOS_VIP__Evento_____Soccer_T_cnico_Universitario_vs_Orense___ZAPPING_ECUADOR_____12_06___PAC___11_00_1">
-    <display-name>Evento | · Soccer Técnico Universitario vs Orense = ZAPPING ECUADOR * · 12/06 · PAC | 11:00</display-name>
+  <channel id="EVENTOS_VIP__Evento_____T_cnico_Universitario_vs_Orense___LigaPro___11_00_1">
+    <display-name>Evento | · Técnico Universitario vs Orense - LigaPro | 11:00</display-name>
   </channel>
-  <channel id="EVENTOS_VIP__Evento_____Soccer_Barcelona_vs_Macar____13_30_1">
-    <display-name>Evento | · Soccer Barcelona vs Macará | 13:30</display-name>
+  <channel id="EVENTOS_VIP__Evento_____Barcelona_vs_Macar____LigaPro___13_30_1">
+    <display-name>Evento | - Barcelona vs Macará · LigaPro | 13:30</display-name>
   </channel>
   <programme start="20261206000000 -0600" stop="20261206152100 -0600" channel="EVENTOS_VIP__Evento_____Indios_de_Mayag_ez_vs_Senadores_de_San_Juan___LBPRC_____15_21_1">
     <title>Próximamente | 15:21 | ◘ Indios de Mayagüez vs Senadores de San Juan ◘ LBPRC ◘</title>
@@ -102753,32 +102753,32 @@
   <programme start="20261206230700 -0600" stop="20261206235959 -0600" channel="Evento_LigaMX__LigaMX_____Guadalajara_vs_Monterrey___Liga_MX_____20_07_1">
     <title>Finalizado | ◘ Guadalajara vs Monterrey ◘ Liga MX ◘</title>
   </programme>
-  <programme start="20261206000000 -0600" stop="20261206110000 -0600" channel="EVENTOS_VIP__Evento_____Soccer_Deportivo_Cuenca_vs_Delfin___11_00_1">
-    <title>Próximamente | 11:00 | · Soccer Deportivo Cuenca vs Delfin</title>
+  <programme start="20261206000000 -0600" stop="20261206110000 -0600" channel="EVENTOS_VIP__Evento_____Deportivo_Cuenca_vs_Delfin___LigaPro___11_00_1">
+    <title>Próximamente | 11:00 | · Deportivo Cuenca vs Delfin - LigaPro</title>
   </programme>
-  <programme start="20261206110000 -0600" stop="20261206140000 -0600" channel="EVENTOS_VIP__Evento_____Soccer_Deportivo_Cuenca_vs_Delfin___11_00_1">
-    <title>⌾ En vivo | 11:00 | · Soccer Deportivo Cuenca vs Delfin</title>
+  <programme start="20261206110000 -0600" stop="20261206140000 -0600" channel="EVENTOS_VIP__Evento_____Deportivo_Cuenca_vs_Delfin___LigaPro___11_00_1">
+    <title>⌾ En vivo | 11:00 | · Deportivo Cuenca vs Delfin - LigaPro</title>
   </programme>
-  <programme start="20261206140000 -0600" stop="20261206235959 -0600" channel="EVENTOS_VIP__Evento_____Soccer_Deportivo_Cuenca_vs_Delfin___11_00_1">
-    <title>Finalizado | · Soccer Deportivo Cuenca vs Delfin</title>
+  <programme start="20261206140000 -0600" stop="20261206235959 -0600" channel="EVENTOS_VIP__Evento_____Deportivo_Cuenca_vs_Delfin___LigaPro___11_00_1">
+    <title>Finalizado | · Deportivo Cuenca vs Delfin - LigaPro</title>
   </programme>
-  <programme start="20261206000000 -0600" stop="20261206110000 -0600" channel="EVENTOS_VIP__Evento_____Soccer_T_cnico_Universitario_vs_Orense___ZAPPING_ECUADOR_____12_06___PAC___11_00_1">
-    <title>Próximamente | 11:00 | · Soccer Técnico Universitario vs Orense = ZAPPING ECUADOR * · 12/06 · PAC</title>
+  <programme start="20261206000000 -0600" stop="20261206110000 -0600" channel="EVENTOS_VIP__Evento_____T_cnico_Universitario_vs_Orense___LigaPro___11_00_1">
+    <title>Próximamente | 11:00 | · Técnico Universitario vs Orense - LigaPro</title>
   </programme>
-  <programme start="20261206110000 -0600" stop="20261206140000 -0600" channel="EVENTOS_VIP__Evento_____Soccer_T_cnico_Universitario_vs_Orense___ZAPPING_ECUADOR_____12_06___PAC___11_00_1">
-    <title>⌾ En vivo | 11:00 | · Soccer Técnico Universitario vs Orense = ZAPPING ECUADOR * · 12/06 · PAC</title>
+  <programme start="20261206110000 -0600" stop="20261206140000 -0600" channel="EVENTOS_VIP__Evento_____T_cnico_Universitario_vs_Orense___LigaPro___11_00_1">
+    <title>⌾ En vivo | 11:00 | · Técnico Universitario vs Orense - LigaPro</title>
   </programme>
-  <programme start="20261206140000 -0600" stop="20261206235959 -0600" channel="EVENTOS_VIP__Evento_____Soccer_T_cnico_Universitario_vs_Orense___ZAPPING_ECUADOR_____12_06___PAC___11_00_1">
-    <title>Finalizado | · Soccer Técnico Universitario vs Orense = ZAPPING ECUADOR * · 12/06 · PAC</title>
+  <programme start="20261206140000 -0600" stop="20261206235959 -0600" channel="EVENTOS_VIP__Evento_____T_cnico_Universitario_vs_Orense___LigaPro___11_00_1">
+    <title>Finalizado | · Técnico Universitario vs Orense - LigaPro</title>
   </programme>
-  <programme start="20261206000000 -0600" stop="20261206133000 -0600" channel="EVENTOS_VIP__Evento_____Soccer_Barcelona_vs_Macar____13_30_1">
-    <title>Próximamente | 13:30 | · Soccer Barcelona vs Macará</title>
+  <programme start="20261206000000 -0600" stop="20261206133000 -0600" channel="EVENTOS_VIP__Evento_____Barcelona_vs_Macar____LigaPro___13_30_1">
+    <title>Próximamente | 13:30 | - Barcelona vs Macará · LigaPro</title>
   </programme>
-  <programme start="20261206133000 -0600" stop="20261206163000 -0600" channel="EVENTOS_VIP__Evento_____Soccer_Barcelona_vs_Macar____13_30_1">
-    <title>⌾ En vivo | 13:30 | · Soccer Barcelona vs Macará</title>
+  <programme start="20261206133000 -0600" stop="20261206163000 -0600" channel="EVENTOS_VIP__Evento_____Barcelona_vs_Macar____LigaPro___13_30_1">
+    <title>⌾ En vivo | 13:30 | - Barcelona vs Macará · LigaPro</title>
   </programme>
-  <programme start="20261206163000 -0600" stop="20261206235959 -0600" channel="EVENTOS_VIP__Evento_____Soccer_Barcelona_vs_Macar____13_30_1">
-    <title>Finalizado | · Soccer Barcelona vs Macará</title>
+  <programme start="20261206163000 -0600" stop="20261206235959 -0600" channel="EVENTOS_VIP__Evento_____Barcelona_vs_Macar____LigaPro___13_30_1">
+    <title>Finalizado | - Barcelona vs Macará · LigaPro</title>
   </programme>
 </tv>
 
