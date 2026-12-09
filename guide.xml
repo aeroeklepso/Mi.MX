@@ -102513,6 +102513,9 @@
   <channel id="EVENTOS_VIP__Evento_____Alajuelense_vs_Deportivo_Saprissa___Primera_Divisi_n_____21_00_1">
     <display-name>Evento | ◘ Alajuelense vs Deportivo Saprissa ◘ Primera División ◘ | 21:00</display-name>
   </channel>
+  <channel id="EVENTOS_VIP__Evento_____Segunda_chile___Dep_Antofagasta_vs_San_Luis___18_00_1">
+    <display-name>Evento | - Segunda chile - Dep.Antofagasta vs San Luis | 18:00</display-name>
+  </channel>
   <channel id="EVENTOS_VIP__Evento_____GA_Southern_vs_Wofford___NCAA_Basketball______18_00_1">
     <display-name>Evento | ◘ GA Southern vs Wofford ◘ NCAA Basketball ◘◘ | 18:00</display-name>
   </channel>
@@ -102866,6 +102869,15 @@
   </programme>
   <programme start="20261210000000 -0600" stop="20261209235959 -0600" channel="EVENTOS_VIP__Evento_____Alajuelense_vs_Deportivo_Saprissa___Primera_Divisi_n_____21_00_1">
     <title>Finalizado | ◘ Alajuelense vs Deportivo Saprissa ◘ Primera División ◘</title>
+  </programme>
+  <programme start="20261209000000 -0600" stop="20261209180000 -0600" channel="EVENTOS_VIP__Evento_____Segunda_chile___Dep_Antofagasta_vs_San_Luis___18_00_1">
+    <title>Próximamente | 18:00 | - Segunda chile - Dep.Antofagasta vs San Luis</title>
+  </programme>
+  <programme start="20261209180000 -0600" stop="20261209210000 -0600" channel="EVENTOS_VIP__Evento_____Segunda_chile___Dep_Antofagasta_vs_San_Luis___18_00_1">
+    <title>⌾ En vivo | 18:00 | - Segunda chile - Dep.Antofagasta vs San Luis</title>
+  </programme>
+  <programme start="20261209210000 -0600" stop="20261209235959 -0600" channel="EVENTOS_VIP__Evento_____Segunda_chile___Dep_Antofagasta_vs_San_Luis___18_00_1">
+    <title>Finalizado | - Segunda chile - Dep.Antofagasta vs San Luis</title>
   </programme>
   <programme start="20261209000000 -0600" stop="20261209180000 -0600" channel="EVENTOS_VIP__Evento_____GA_Southern_vs_Wofford___NCAA_Basketball______18_00_1">
     <title>Próximamente | 18:00 | ◘ GA Southern vs Wofford ◘ NCAA Basketball ◘◘</title>
