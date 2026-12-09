@@ -102426,29 +102426,8 @@
     <desc>Dos parejas vulnerables se enfrentan en "El duelo" y la pareja perdedora es expulsada de la isla.</desc>
     <episode-num system="xmltv_ns" />
   </programme>
-  <channel id="EVENTOS_VIP__Evento_____Barcelona_vs_Manchester_City___UEFA_Youth_League_____07_00_1">
-    <display-name>Evento | ◘ Barcelona vs Manchester City ◘ UEFA Youth League ◘ | 07:00</display-name>
-  </channel>
-  <channel id="EVENTOS_VIP__Evento_____Napoli_vs_Club_Brugge___UEFA_Youth_League______08_00_1">
-    <display-name>Evento | ◘ Napoli vs Club Brugge ◘ UEFA Youth League ◘◘ | 08:00</display-name>
-  </channel>
-  <channel id="EVENTOS_VIP__Evento_____FC_Bayern_M_nchen_vs_Slavia_Prague___UEFA_Youth_League______10_00_1">
-    <display-name>Evento | ◘ FC Bayern München vs Slavia Prague ◘ UEFA Youth League ◘◘ | 10:00</display-name>
-  </channel>
-  <channel id="EVENTOS_VIP__Evento_____Al_Gharafa__Q_vs___vs__Al_Nassr__KSA____AFC_Champions_League______10_50_1">
-    <display-name>Evento | ◘ Al Gharafa (Q vs ) vs. Al Nassr (KSA) ◘ AFC Champions League ◘◘ | 10:50</display-name>
-  </channel>
-  <channel id="EVENTOS_VIP__Evento_____Viking_vs_Feyenoord___UEFA_Champions_League_____12_30_1">
-    <display-name>Evento | ◘ Viking vs Feyenoord ◘ UEFA Champions League ◘ | 12:30</display-name>
-  </channel>
-  <channel id="EVENTOS_VIP__Evento_____Villarreal_vs_Sabah___UEFA_Champions_League______12_30_1">
-    <display-name>Evento | ◘ Villarreal vs Sabah ◘ UEFA Champions League ◘◘ | 12:30</display-name>
-  </channel>
   <channel id="EVENTOS_VIP__Evento_____AEK_vs_hens_vs__Galatasaray___UEFA_Champions_League_____14_40_1">
     <display-name>Evento | ◘ AEK vs hens vs. Galatasaray ◘ UEFA Champions League ◘ | 14:40</display-name>
-  </channel>
-  <channel id="EVENTOS_VIP__Evento_____Aston_Villa_vs_PSG___UEFA_Champions_League_____14_40_1">
-    <display-name>Evento | ◘ Aston Villa vs PSG ◘ UEFA Champions League ◘ | 14:40</display-name>
   </channel>
   <channel id="EVENTOS_VIP__Evento_____Barcelona_vs_Manchester_City___UEFA_Champions_League______14_40_1">
     <display-name>Evento | ◘ Barcelona vs Manchester City ◘ UEFA Champions League ◘◘ | 14:40</display-name>
@@ -102585,60 +102564,6 @@
   <channel id="EVENTOS_VIP__Evento_____Se_vs_tle_Kraken_vs__San_Jose_Sharks___NHL______21_30_1">
     <display-name>Evento | ◘ Se vs tle Kraken vs. San Jose Sharks ◘ NHL ◘◘ | 21:30</display-name>
   </channel>
-  <programme start="20261208000000 -0600" stop="20261208070000 -0600" channel="EVENTOS_VIP__Evento_____Barcelona_vs_Manchester_City___UEFA_Youth_League_____07_00_1">
-    <title>Próximamente | 07:00 | ◘ Barcelona vs Manchester City ◘ UEFA Youth League ◘</title>
-  </programme>
-  <programme start="20261208070000 -0600" stop="20261208100000 -0600" channel="EVENTOS_VIP__Evento_____Barcelona_vs_Manchester_City___UEFA_Youth_League_____07_00_1">
-    <title>⌾ En vivo | 07:00 | ◘ Barcelona vs Manchester City ◘ UEFA Youth League ◘</title>
-  </programme>
-  <programme start="20261208100000 -0600" stop="20261208235959 -0600" channel="EVENTOS_VIP__Evento_____Barcelona_vs_Manchester_City___UEFA_Youth_League_____07_00_1">
-    <title>Finalizado | ◘ Barcelona vs Manchester City ◘ UEFA Youth League ◘</title>
-  </programme>
-  <programme start="20261208000000 -0600" stop="20261208080000 -0600" channel="EVENTOS_VIP__Evento_____Napoli_vs_Club_Brugge___UEFA_Youth_League______08_00_1">
-    <title>Próximamente | 08:00 | ◘ Napoli vs Club Brugge ◘ UEFA Youth League ◘◘</title>
-  </programme>
-  <programme start="20261208080000 -0600" stop="20261208110000 -0600" channel="EVENTOS_VIP__Evento_____Napoli_vs_Club_Brugge___UEFA_Youth_League______08_00_1">
-    <title>⌾ En vivo | 08:00 | ◘ Napoli vs Club Brugge ◘ UEFA Youth League ◘◘</title>
-  </programme>
-  <programme start="20261208110000 -0600" stop="20261208235959 -0600" channel="EVENTOS_VIP__Evento_____Napoli_vs_Club_Brugge___UEFA_Youth_League______08_00_1">
-    <title>Finalizado | ◘ Napoli vs Club Brugge ◘ UEFA Youth League ◘◘</title>
-  </programme>
-  <programme start="20261208000000 -0600" stop="20261208100000 -0600" channel="EVENTOS_VIP__Evento_____FC_Bayern_M_nchen_vs_Slavia_Prague___UEFA_Youth_League______10_00_1">
-    <title>Próximamente | 10:00 | ◘ FC Bayern München vs Slavia Prague ◘ UEFA Youth League ◘◘</title>
-  </programme>
-  <programme start="20261208100000 -0600" stop="20261208130000 -0600" channel="EVENTOS_VIP__Evento_____FC_Bayern_M_nchen_vs_Slavia_Prague___UEFA_Youth_League______10_00_1">
-    <title>⌾ En vivo | 10:00 | ◘ FC Bayern München vs Slavia Prague ◘ UEFA Youth League ◘◘</title>
-  </programme>
-  <programme start="20261208130000 -0600" stop="20261208235959 -0600" channel="EVENTOS_VIP__Evento_____FC_Bayern_M_nchen_vs_Slavia_Prague___UEFA_Youth_League______10_00_1">
-    <title>Finalizado | ◘ FC Bayern München vs Slavia Prague ◘ UEFA Youth League ◘◘</title>
-  </programme>
-  <programme start="20261208000000 -0600" stop="20261208105000 -0600" channel="EVENTOS_VIP__Evento_____Al_Gharafa__Q_vs___vs__Al_Nassr__KSA____AFC_Champions_League______10_50_1">
-    <title>Próximamente | 10:50 | ◘ Al Gharafa (Q vs ) vs. Al Nassr (KSA) ◘ AFC Champions League ◘◘</title>
-  </programme>
-  <programme start="20261208105000 -0600" stop="20261208135000 -0600" channel="EVENTOS_VIP__Evento_____Al_Gharafa__Q_vs___vs__Al_Nassr__KSA____AFC_Champions_League______10_50_1">
-    <title>⌾ En vivo | 10:50 | ◘ Al Gharafa (Q vs ) vs. Al Nassr (KSA) ◘ AFC Champions League ◘◘</title>
-  </programme>
-  <programme start="20261208135000 -0600" stop="20261208235959 -0600" channel="EVENTOS_VIP__Evento_____Al_Gharafa__Q_vs___vs__Al_Nassr__KSA____AFC_Champions_League______10_50_1">
-    <title>Finalizado | ◘ Al Gharafa (Q vs ) vs. Al Nassr (KSA) ◘ AFC Champions League ◘◘</title>
-  </programme>
-  <programme start="20261208000000 -0600" stop="20261208123000 -0600" channel="EVENTOS_VIP__Evento_____Viking_vs_Feyenoord___UEFA_Champions_League_____12_30_1">
-    <title>Próximamente | 12:30 | ◘ Viking vs Feyenoord ◘ UEFA Champions League ◘</title>
-  </programme>
-  <programme start="20261208123000 -0600" stop="20261208153000 -0600" channel="EVENTOS_VIP__Evento_____Viking_vs_Feyenoord___UEFA_Champions_League_____12_30_1">
-    <title>⌾ En vivo | 12:30 | ◘ Viking vs Feyenoord ◘ UEFA Champions League ◘</title>
-  </programme>
-  <programme start="20261208153000 -0600" stop="20261208235959 -0600" channel="EVENTOS_VIP__Evento_____Viking_vs_Feyenoord___UEFA_Champions_League_____12_30_1">
-    <title>Finalizado | ◘ Viking vs Feyenoord ◘ UEFA Champions League ◘</title>
-  </programme>
-  <programme start="20261208000000 -0600" stop="20261208123000 -0600" channel="EVENTOS_VIP__Evento_____Villarreal_vs_Sabah___UEFA_Champions_League______12_30_1">
-    <title>Próximamente | 12:30 | ◘ Villarreal vs Sabah ◘ UEFA Champions League ◘◘</title>
-  </programme>
-  <programme start="20261208123000 -0600" stop="20261208153000 -0600" channel="EVENTOS_VIP__Evento_____Villarreal_vs_Sabah___UEFA_Champions_League______12_30_1">
-    <title>⌾ En vivo | 12:30 | ◘ Villarreal vs Sabah ◘ UEFA Champions League ◘◘</title>
-  </programme>
-  <programme start="20261208153000 -0600" stop="20261208235959 -0600" channel="EVENTOS_VIP__Evento_____Villarreal_vs_Sabah___UEFA_Champions_League______12_30_1">
-    <title>Finalizado | ◘ Villarreal vs Sabah ◘ UEFA Champions League ◘◘</title>
-  </programme>
   <programme start="20261208000000 -0600" stop="20261208144000 -0600" channel="EVENTOS_VIP__Evento_____AEK_vs_hens_vs__Galatasaray___UEFA_Champions_League_____14_40_1">
     <title>Próximamente | 14:40 | ◘ AEK vs hens vs. Galatasaray ◘ UEFA Champions League ◘</title>
   </programme>
@@ -102647,15 +102572,6 @@
   </programme>
   <programme start="20261208174000 -0600" stop="20261208235959 -0600" channel="EVENTOS_VIP__Evento_____AEK_vs_hens_vs__Galatasaray___UEFA_Champions_League_____14_40_1">
     <title>Finalizado | ◘ AEK vs hens vs. Galatasaray ◘ UEFA Champions League ◘</title>
-  </programme>
-  <programme start="20261208000000 -0600" stop="20261208144000 -0600" channel="EVENTOS_VIP__Evento_____Aston_Villa_vs_PSG___UEFA_Champions_League_____14_40_1">
-    <title>Próximamente | 14:40 | ◘ Aston Villa vs PSG ◘ UEFA Champions League ◘</title>
-  </programme>
-  <programme start="20261208144000 -0600" stop="20261208174000 -0600" channel="EVENTOS_VIP__Evento_____Aston_Villa_vs_PSG___UEFA_Champions_League_____14_40_1">
-    <title>⌾ En vivo | 14:40 | ◘ Aston Villa vs PSG ◘ UEFA Champions League ◘</title>
-  </programme>
-  <programme start="20261208174000 -0600" stop="20261208235959 -0600" channel="EVENTOS_VIP__Evento_____Aston_Villa_vs_PSG___UEFA_Champions_League_____14_40_1">
-    <title>Finalizado | ◘ Aston Villa vs PSG ◘ UEFA Champions League ◘</title>
   </programme>
   <programme start="20261208000000 -0600" stop="20261208144000 -0600" channel="EVENTOS_VIP__Evento_____Barcelona_vs_Manchester_City___UEFA_Champions_League______14_40_1">
     <title>Próximamente | 14:40 | ◘ Barcelona vs Manchester City ◘ UEFA Champions League ◘◘</title>
