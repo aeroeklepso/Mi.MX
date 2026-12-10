@@ -100774,6 +100774,9 @@
   <channel id="EVENTOS_VIP__Evento_____Senadores_de_San_Juan_vs_Gigantes_de_Carolina___LBPRC_____18_21_1">
     <display-name>Evento | ◘ Senadores de San Juan vs Gigantes de Carolina ◘ LBPRC ◘ | 18:21</display-name>
   </channel>
+  <channel id="Evento_Basketball_Champions_League_Americas_2026_27__Basketball_Champions_League_Americas_2026_27___Ferro_vs_Pe_arol___19_10_1">
+    <display-name>Basketball Champions League Americas 2026-27 | Ferro vs Peñarol | 19:10</display-name>
+  </channel>
   <channel id="EVENTOS_VIP__Evento_____Tom_vs_eros_de_Culiac_n_vs__Naranjeros_de_Hermosillo___LMP_____21_05_1">
     <display-name>Evento | ◘ Tom vs eros de Culiacán vs. Naranjeros de Hermosillo ◘ LMP ◘ | 21:05</display-name>
   </channel>
@@ -101211,6 +101214,15 @@
   </programme>
   <programme start="20261209212100 -0600" stop="20261209235959 -0600" channel="EVENTOS_VIP__Evento_____Senadores_de_San_Juan_vs_Gigantes_de_Carolina___LBPRC_____18_21_1">
     <title>Finalizado | ◘ Senadores de San Juan vs Gigantes de Carolina ◘ LBPRC ◘</title>
+  </programme>
+  <programme start="20261209000000 -0600" stop="20261209191000 -0600" channel="Evento_Basketball_Champions_League_Americas_2026_27__Basketball_Champions_League_Americas_2026_27___Ferro_vs_Pe_arol___19_10_1">
+    <title>Próximamente | 19:10 | Ferro vs Peñarol</title>
+  </programme>
+  <programme start="20261209191000 -0600" stop="20261209221000 -0600" channel="Evento_Basketball_Champions_League_Americas_2026_27__Basketball_Champions_League_Americas_2026_27___Ferro_vs_Pe_arol___19_10_1">
+    <title>⌾ En vivo | 19:10 | Ferro vs Peñarol</title>
+  </programme>
+  <programme start="20261209221000 -0600" stop="20261209235959 -0600" channel="Evento_Basketball_Champions_League_Americas_2026_27__Basketball_Champions_League_Americas_2026_27___Ferro_vs_Pe_arol___19_10_1">
+    <title>Finalizado | Ferro vs Peñarol</title>
   </programme>
   <programme start="20261209000000 -0600" stop="20261209210500 -0600" channel="EVENTOS_VIP__Evento_____Tom_vs_eros_de_Culiac_n_vs__Naranjeros_de_Hermosillo___LMP_____21_05_1">
     <title>Próximamente | 21:05 | ◘ Tom vs eros de Culiacán vs. Naranjeros de Hermosillo ◘ LMP ◘</title>
