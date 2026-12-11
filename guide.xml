@@ -90558,6 +90558,12 @@
   <channel id="EVENTOS_VIP__Evento_____Liga_Ecuabet___Mushuc_Runa_vs_Deportivo_Cuenca___15_30_1">
     <display-name>Evento | - Liga Ecuabet - Mushuc Runa vs Deportivo Cuenca | 15:30</display-name>
   </channel>
+  <channel id="EVENTOS_VIP__Evento_____Copa_UC_Sub_17_2026___U__C_vs__lioca_vs_Racing___15_45_1">
+    <display-name>Evento | - Copa UC Sub-17 2026 - U. C vs ólioca vs Racing | 15:45</display-name>
+  </channel>
+  <channel id="EVENTOS_VIP__Evento_____Copa_UC_Sub_17_2026___Uruguay_vs_Jap_n___17_30_1">
+    <display-name>Evento | - Copa UC Sub-17 2026 - Uruguay vs Japón | 17:30</display-name>
+  </channel>
   <channel id="EVENTOS_VIP__Evento_____Denver_vs_UTSA___NCAA_Basketball______12_00_1">
     <display-name>Evento | ◘ Denver vs UTSA ◘ NCAA Basketball ◘◘ | 12:00</display-name>
   </channel>
@@ -90899,6 +90905,24 @@
   </programme>
   <programme start="20261211183000 -0600" stop="20261211235959 -0600" channel="EVENTOS_VIP__Evento_____Liga_Ecuabet___Mushuc_Runa_vs_Deportivo_Cuenca___15_30_1">
     <title>Finalizado | - Liga Ecuabet - Mushuc Runa vs Deportivo Cuenca</title>
+  </programme>
+  <programme start="20261211000000 -0600" stop="20261211154500 -0600" channel="EVENTOS_VIP__Evento_____Copa_UC_Sub_17_2026___U__C_vs__lioca_vs_Racing___15_45_1">
+    <title>Próximamente | 15:45 | - Copa UC Sub-17 2026 - U. C vs ólioca vs Racing</title>
+  </programme>
+  <programme start="20261211154500 -0600" stop="20261211184500 -0600" channel="EVENTOS_VIP__Evento_____Copa_UC_Sub_17_2026___U__C_vs__lioca_vs_Racing___15_45_1">
+    <title>⌾ En vivo | 15:45 | - Copa UC Sub-17 2026 - U. C vs ólioca vs Racing</title>
+  </programme>
+  <programme start="20261211184500 -0600" stop="20261211235959 -0600" channel="EVENTOS_VIP__Evento_____Copa_UC_Sub_17_2026___U__C_vs__lioca_vs_Racing___15_45_1">
+    <title>Finalizado | - Copa UC Sub-17 2026 - U. C vs ólioca vs Racing</title>
+  </programme>
+  <programme start="20261211000000 -0600" stop="20261211173000 -0600" channel="EVENTOS_VIP__Evento_____Copa_UC_Sub_17_2026___Uruguay_vs_Jap_n___17_30_1">
+    <title>Próximamente | 17:30 | - Copa UC Sub-17 2026 - Uruguay vs Japón</title>
+  </programme>
+  <programme start="20261211173000 -0600" stop="20261211203000 -0600" channel="EVENTOS_VIP__Evento_____Copa_UC_Sub_17_2026___Uruguay_vs_Jap_n___17_30_1">
+    <title>⌾ En vivo | 17:30 | - Copa UC Sub-17 2026 - Uruguay vs Japón</title>
+  </programme>
+  <programme start="20261211203000 -0600" stop="20261211235959 -0600" channel="EVENTOS_VIP__Evento_____Copa_UC_Sub_17_2026___Uruguay_vs_Jap_n___17_30_1">
+    <title>Finalizado | - Copa UC Sub-17 2026 - Uruguay vs Japón</title>
   </programme>
   <programme start="20261211000000 -0600" stop="20261211120000 -0600" channel="EVENTOS_VIP__Evento_____Denver_vs_UTSA___NCAA_Basketball______12_00_1">
     <title>Próximamente | 12:00 | ◘ Denver vs UTSA ◘ NCAA Basketball ◘◘</title>
