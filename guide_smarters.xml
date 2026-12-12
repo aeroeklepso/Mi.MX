@@ -71760,6 +71760,12 @@
   <channel id="EVENTOS_VIP__Evento_____Deportivo_Saprissa_vs_Alajuelense___Primera_Costa_Rica_____21_00_1">
     <display-name>Evento | ◘ Deportivo Saprissa vs Alajuelense ◘ Primera Costa Rica ◘ | 21:00</display-name>
   </channel>
+  <channel id="EVENTOS_VIP__Evento____LigaEcuabet_Delfin_SC_vs_Tecnico___16_30_1">
+    <display-name>Evento | -LigaEcuabet-Delfin SC vs Tecnico | 16:30</display-name>
+  </channel>
+  <channel id="EVENTOS_VIP__Evento____LigaEcuabet_Orense_SC_vs_Manta_FC___16_30_1">
+    <display-name>Evento | -LigaEcuabet-Orense SC vs Manta FC | 16:30</display-name>
+  </channel>
   <channel id="EVENTOS_VIP__Evento_____Endicott_vs_Cortland___NCAA_Football______12_00_1">
     <display-name>Evento | ◘ Endicott vs Cortland ◘ NCAA Football ◘◘ | 12:00</display-name>
   </channel>
@@ -72524,6 +72530,24 @@
   </programme>
   <programme start="20261213060000" stop="20261213055959" channel="EVENTOS_VIP__Evento_____Deportivo_Saprissa_vs_Alajuelense___Primera_Costa_Rica_____21_00_1">
     <title>Finalizado | ◘ Deportivo Saprissa vs Alajuelense ◘ Primera Costa Rica ◘</title>
+  </programme>
+  <programme start="20261212060000" stop="20261212223000" channel="EVENTOS_VIP__Evento____LigaEcuabet_Delfin_SC_vs_Tecnico___16_30_1">
+    <title>Próximamente | 16:30 | -LigaEcuabet-Delfin SC vs Tecnico</title>
+  </programme>
+  <programme start="20261212223000" stop="20261213013000" channel="EVENTOS_VIP__Evento____LigaEcuabet_Delfin_SC_vs_Tecnico___16_30_1">
+    <title>⌾ En vivo | 16:30 | -LigaEcuabet-Delfin SC vs Tecnico</title>
+  </programme>
+  <programme start="20261213013000" stop="20261213055959" channel="EVENTOS_VIP__Evento____LigaEcuabet_Delfin_SC_vs_Tecnico___16_30_1">
+    <title>Finalizado | -LigaEcuabet-Delfin SC vs Tecnico</title>
+  </programme>
+  <programme start="20261212060000" stop="20261212223000" channel="EVENTOS_VIP__Evento____LigaEcuabet_Orense_SC_vs_Manta_FC___16_30_1">
+    <title>Próximamente | 16:30 | -LigaEcuabet-Orense SC vs Manta FC</title>
+  </programme>
+  <programme start="20261212223000" stop="20261213013000" channel="EVENTOS_VIP__Evento____LigaEcuabet_Orense_SC_vs_Manta_FC___16_30_1">
+    <title>⌾ En vivo | 16:30 | -LigaEcuabet-Orense SC vs Manta FC</title>
+  </programme>
+  <programme start="20261213013000" stop="20261213055959" channel="EVENTOS_VIP__Evento____LigaEcuabet_Orense_SC_vs_Manta_FC___16_30_1">
+    <title>Finalizado | -LigaEcuabet-Orense SC vs Manta FC</title>
   </programme>
   <programme start="20261212060000" stop="20261212180000" channel="EVENTOS_VIP__Evento_____Endicott_vs_Cortland___NCAA_Football______12_00_1">
     <title>Próximamente | 12:00 | ◘ Endicott vs Cortland ◘ NCAA Football ◘◘</title>
