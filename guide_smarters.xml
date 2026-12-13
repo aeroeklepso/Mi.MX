@@ -69072,6 +69072,15 @@
   <channel id="Evento_LigaMX__LigaMX_____Guadalajara_vs_Cruz_Azul___Liga_MX_____20_07_1">
     <display-name>LigaMX | ◘ Guadalajara vs Cruz Azul ◘ Liga MX ◘ | 20:07</display-name>
   </channel>
+  <channel id="EVENTOS_VIP__Evento_____Liga_Ecuabet___U__C_vs__lica_vs__LDU_Quito___16_30_1">
+    <display-name>Evento | - Liga Ecuabet - U. C vs ólica vs. LDU Quito | 16:30</display-name>
+  </channel>
+  <channel id="EVENTOS_VIP__Evento_____Liga_Ecuabet___Marcar__vs_Aucas___16_30_1">
+    <display-name>Evento | - Liga Ecuabet - Marcará vs Aucas | 16:30</display-name>
+  </channel>
+  <channel id="EVENTOS_VIP__Evento_____Liga_Ecuabet___Independiente_del_Valle_vs_Barcelona___14_00_1">
+    <display-name>Evento | - Liga Ecuabet - Independiente del Valle vs Barcelona | 14:00</display-name>
+  </channel>
   <channel id="EVENTOS_VIP__Evento_____Alcorn_St_vs_FGCU___NCAA_Basketball______12_00_1">
     <display-name>Evento | ◘ Alcorn St vs FGCU ◘ NCAA Basketball ◘◘ | 12:00</display-name>
   </channel>
@@ -69650,6 +69659,33 @@
   </programme>
   <programme start="20261214050700" stop="20261214055959" channel="Evento_LigaMX__LigaMX_____Guadalajara_vs_Cruz_Azul___Liga_MX_____20_07_1">
     <title>Finalizado | ◘ Guadalajara vs Cruz Azul ◘ Liga MX ◘</title>
+  </programme>
+  <programme start="20261213060000" stop="20261213223000" channel="EVENTOS_VIP__Evento_____Liga_Ecuabet___U__C_vs__lica_vs__LDU_Quito___16_30_1">
+    <title>Próximamente | 16:30 | - Liga Ecuabet - U. C vs ólica vs. LDU Quito</title>
+  </programme>
+  <programme start="20261213223000" stop="20261214013000" channel="EVENTOS_VIP__Evento_____Liga_Ecuabet___U__C_vs__lica_vs__LDU_Quito___16_30_1">
+    <title>⌾ En vivo | 16:30 | - Liga Ecuabet - U. C vs ólica vs. LDU Quito</title>
+  </programme>
+  <programme start="20261214013000" stop="20261214055959" channel="EVENTOS_VIP__Evento_____Liga_Ecuabet___U__C_vs__lica_vs__LDU_Quito___16_30_1">
+    <title>Finalizado | - Liga Ecuabet - U. C vs ólica vs. LDU Quito</title>
+  </programme>
+  <programme start="20261213060000" stop="20261213223000" channel="EVENTOS_VIP__Evento_____Liga_Ecuabet___Marcar__vs_Aucas___16_30_1">
+    <title>Próximamente | 16:30 | - Liga Ecuabet - Marcará vs Aucas</title>
+  </programme>
+  <programme start="20261213223000" stop="20261214013000" channel="EVENTOS_VIP__Evento_____Liga_Ecuabet___Marcar__vs_Aucas___16_30_1">
+    <title>⌾ En vivo | 16:30 | - Liga Ecuabet - Marcará vs Aucas</title>
+  </programme>
+  <programme start="20261214013000" stop="20261214055959" channel="EVENTOS_VIP__Evento_____Liga_Ecuabet___Marcar__vs_Aucas___16_30_1">
+    <title>Finalizado | - Liga Ecuabet - Marcará vs Aucas</title>
+  </programme>
+  <programme start="20261213060000" stop="20261213200000" channel="EVENTOS_VIP__Evento_____Liga_Ecuabet___Independiente_del_Valle_vs_Barcelona___14_00_1">
+    <title>Próximamente | 14:00 | - Liga Ecuabet - Independiente del Valle vs Barcelona</title>
+  </programme>
+  <programme start="20261213200000" stop="20261213230000" channel="EVENTOS_VIP__Evento_____Liga_Ecuabet___Independiente_del_Valle_vs_Barcelona___14_00_1">
+    <title>⌾ En vivo | 14:00 | - Liga Ecuabet - Independiente del Valle vs Barcelona</title>
+  </programme>
+  <programme start="20261213230000" stop="20261214055959" channel="EVENTOS_VIP__Evento_____Liga_Ecuabet___Independiente_del_Valle_vs_Barcelona___14_00_1">
+    <title>Finalizado | - Liga Ecuabet - Independiente del Valle vs Barcelona</title>
   </programme>
   <programme start="20261213060000" stop="20261213180000" channel="EVENTOS_VIP__Evento_____Alcorn_St_vs_FGCU___NCAA_Basketball______12_00_1">
     <title>Próximamente | 12:00 | ◘ Alcorn St vs FGCU ◘ NCAA Basketball ◘◘</title>
