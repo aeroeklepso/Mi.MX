@@ -72180,6 +72180,9 @@
   <channel id="EVENTOS_VIP__Evento_____Mar_vs_h_n_vs__Olimpia___Liga_Nacional_____21_00_1">
     <display-name>Evento | ◘ Mar vs hón vs. Olimpia ◘ Liga Nacional ◘ | 21:00</display-name>
   </channel>
+  <channel id="EVENTOS_VIP__Evento_____GVVV_Veenendaal_vs_Feyenoord___Copa_de_los_Pa_ses_Bajos___11_45_1">
+    <display-name>Evento | - GVVV Veenendaal vs Feyenoord - Copa de los Países Bajos | 11:45</display-name>
+  </channel>
   <channel id="EVENTOS_VIP__Evento_____College_of_Biblical_Studies_vs_Rice___NCAA_Basketball______12_00_1">
     <display-name>Evento | ◘ College of Biblical Studies vs Rice ◘ NCAA Basketball ◘◘ | 12:00</display-name>
   </channel>
@@ -72602,6 +72605,15 @@
   </programme>
   <programme start="20261217060000" stop="20261217055959" channel="EVENTOS_VIP__Evento_____Mar_vs_h_n_vs__Olimpia___Liga_Nacional_____21_00_1">
     <title>Finalizado | ◘ Mar vs hón vs. Olimpia ◘ Liga Nacional ◘</title>
+  </programme>
+  <programme start="20261216060000" stop="20261216174500" channel="EVENTOS_VIP__Evento_____GVVV_Veenendaal_vs_Feyenoord___Copa_de_los_Pa_ses_Bajos___11_45_1">
+    <title>Próximamente | 11:45 | - GVVV Veenendaal vs Feyenoord - Copa de los Países Bajos</title>
+  </programme>
+  <programme start="20261216174500" stop="20261216204500" channel="EVENTOS_VIP__Evento_____GVVV_Veenendaal_vs_Feyenoord___Copa_de_los_Pa_ses_Bajos___11_45_1">
+    <title>⌾ En vivo | 11:45 | - GVVV Veenendaal vs Feyenoord - Copa de los Países Bajos</title>
+  </programme>
+  <programme start="20261216204500" stop="20261217055959" channel="EVENTOS_VIP__Evento_____GVVV_Veenendaal_vs_Feyenoord___Copa_de_los_Pa_ses_Bajos___11_45_1">
+    <title>Finalizado | - GVVV Veenendaal vs Feyenoord - Copa de los Países Bajos</title>
   </programme>
   <programme start="20261216060000" stop="20261216180000" channel="EVENTOS_VIP__Evento_____College_of_Biblical_Studies_vs_Rice___NCAA_Basketball______12_00_1">
     <title>Próximamente | 12:00 | ◘ College of Biblical Studies vs Rice ◘ NCAA Basketball ◘◘</title>
