@@ -70173,6 +70173,9 @@
   <channel id="EVENTOS_VIP__Evento_____BASQUET_CHILE___Dep__Valdivia_vs_Colegio_Los_Leones___19_30_1">
     <display-name>Evento | - BASQUET CHILE - Dep. Valdivia vs Colegio Los Leones | 19:30</display-name>
   </channel>
+  <channel id="Evento___8_30_PM____8_30_PM___Alajuelense_vs_Cartagin_s___8_30_1">
+    <display-name>⚽ 8:30 PM | Alajuelense vs Cartaginés | 8:30</display-name>
+  </channel>
   <channel id="EVENTOS_VIP__Evento_____Louisiana_vs_Jax_State___NCAA_Football______14_00_1">
     <display-name>Evento | ◘ Louisiana vs Jax State ◘ NCAA Football ◘◘ | 14:00</display-name>
   </channel>
@@ -70349,6 +70352,15 @@
   </programme>
   <programme start="20261224043000" stop="20261224055959" channel="EVENTOS_VIP__Evento_____BASQUET_CHILE___Dep__Valdivia_vs_Colegio_Los_Leones___19_30_1">
     <title>Finalizado | - BASQUET CHILE - Dep. Valdivia vs Colegio Los Leones</title>
+  </programme>
+  <programme start="20261223060000" stop="20261223143000" channel="Evento___8_30_PM____8_30_PM___Alajuelense_vs_Cartagin_s___8_30_1">
+    <title>Próximamente | 08:30 | Alajuelense vs Cartaginés</title>
+  </programme>
+  <programme start="20261223143000" stop="20261223173000" channel="Evento___8_30_PM____8_30_PM___Alajuelense_vs_Cartagin_s___8_30_1">
+    <title>⌾ En vivo | 08:30 | Alajuelense vs Cartaginés</title>
+  </programme>
+  <programme start="20261223173000" stop="20261224055959" channel="Evento___8_30_PM____8_30_PM___Alajuelense_vs_Cartagin_s___8_30_1">
+    <title>Finalizado | Alajuelense vs Cartaginés</title>
   </programme>
   <programme start="20261223060000" stop="20261223200000" channel="EVENTOS_VIP__Evento_____Louisiana_vs_Jax_State___NCAA_Football______14_00_1">
     <title>Próximamente | 14:00 | ◘ Louisiana vs Jax State ◘ NCAA Football ◘◘</title>
