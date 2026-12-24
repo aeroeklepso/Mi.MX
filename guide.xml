@@ -70170,6 +70170,9 @@
   <channel id="EVENTOS_VIP__Evento_____Boston_vs_Seattle_Torrent___PWHL_____22_00_1">
     <display-name>Evento | ◘ Boston vs Seattle Torrent ◘ PWHL ◘ | 22:00</display-name>
   </channel>
+  <channel id="EVENTOS_VIP__Evento_____BASQUET_CHILE___Dep__Valdivia_vs_Colegio_Los_Leones___19_30_1">
+    <display-name>Evento | - BASQUET CHILE - Dep. Valdivia vs Colegio Los Leones | 19:30</display-name>
+  </channel>
   <channel id="EVENTOS_VIP__Evento_____Louisiana_vs_Jax_State___NCAA_Football______14_00_1">
     <display-name>Evento | ◘ Louisiana vs Jax State ◘ NCAA Football ◘◘ | 14:00</display-name>
   </channel>
@@ -70337,6 +70340,15 @@
   </programme>
   <programme start="20261224010000 -0600" stop="20261223235959 -0600" channel="EVENTOS_VIP__Evento_____Boston_vs_Seattle_Torrent___PWHL_____22_00_1">
     <title>Finalizado | ◘ Boston vs Seattle Torrent ◘ PWHL ◘</title>
+  </programme>
+  <programme start="20261223000000 -0600" stop="20261223193000 -0600" channel="EVENTOS_VIP__Evento_____BASQUET_CHILE___Dep__Valdivia_vs_Colegio_Los_Leones___19_30_1">
+    <title>Próximamente | 19:30 | - BASQUET CHILE - Dep. Valdivia vs Colegio Los Leones</title>
+  </programme>
+  <programme start="20261223193000 -0600" stop="20261223223000 -0600" channel="EVENTOS_VIP__Evento_____BASQUET_CHILE___Dep__Valdivia_vs_Colegio_Los_Leones___19_30_1">
+    <title>⌾ En vivo | 19:30 | - BASQUET CHILE - Dep. Valdivia vs Colegio Los Leones</title>
+  </programme>
+  <programme start="20261223223000 -0600" stop="20261223235959 -0600" channel="EVENTOS_VIP__Evento_____BASQUET_CHILE___Dep__Valdivia_vs_Colegio_Los_Leones___19_30_1">
+    <title>Finalizado | - BASQUET CHILE - Dep. Valdivia vs Colegio Los Leones</title>
   </programme>
   <programme start="20261223000000 -0600" stop="20261223140000 -0600" channel="EVENTOS_VIP__Evento_____Louisiana_vs_Jax_State___NCAA_Football______14_00_1">
     <title>Próximamente | 14:00 | ◘ Louisiana vs Jax State ◘ NCAA Football ◘◘</title>
