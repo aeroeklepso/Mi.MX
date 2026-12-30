@@ -70115,6 +70115,9 @@
   <channel id="EVENTOS_VIP__Evento_____Germany_U20_vs_Sweden_U20___World_Junior_Championship_____20_30_1">
     <display-name>Evento | ◘ Germany U20 vs Sweden U20 ◘ World Junior Championship ◘ | 20:30</display-name>
   </channel>
+  <channel id="EVENTOS_VIP__Evento_____Dep__Valdivia_vs_Colegio_Los_Leones___Liga_CHERY___18_20_1">
+    <display-name>Evento | - Dep. Valdivia vs Colegio Los Leones - Liga CHERY | 18:20</display-name>
+  </channel>
   <channel id="EVENTOS_VIP__Evento_____South_Carolina_vs_East_Carolina___NCAA_Football___Birmingham_Bowl_____14_00_1">
     <display-name>Evento | ◘ South Carolina vs East Carolina ◘ NCAA Football - Birmingham Bowl ◘ | 14:00</display-name>
   </channel>
@@ -70396,6 +70399,15 @@
   </programme>
   <programme start="20261229233000 -0600" stop="20261229235959 -0600" channel="EVENTOS_VIP__Evento_____Germany_U20_vs_Sweden_U20___World_Junior_Championship_____20_30_1">
     <title>Finalizado | ◘ Germany U20 vs Sweden U20 ◘ World Junior Championship ◘</title>
+  </programme>
+  <programme start="20261229000000 -0600" stop="20261229182000 -0600" channel="EVENTOS_VIP__Evento_____Dep__Valdivia_vs_Colegio_Los_Leones___Liga_CHERY___18_20_1">
+    <title>Próximamente | 18:20 | - Dep. Valdivia vs Colegio Los Leones - Liga CHERY</title>
+  </programme>
+  <programme start="20261229182000 -0600" stop="20261229212000 -0600" channel="EVENTOS_VIP__Evento_____Dep__Valdivia_vs_Colegio_Los_Leones___Liga_CHERY___18_20_1">
+    <title>⌾ En vivo | 18:20 | - Dep. Valdivia vs Colegio Los Leones - Liga CHERY</title>
+  </programme>
+  <programme start="20261229212000 -0600" stop="20261229235959 -0600" channel="EVENTOS_VIP__Evento_____Dep__Valdivia_vs_Colegio_Los_Leones___Liga_CHERY___18_20_1">
+    <title>Finalizado | - Dep. Valdivia vs Colegio Los Leones - Liga CHERY</title>
   </programme>
   <programme start="20261229000000 -0600" stop="20261229140000 -0600" channel="EVENTOS_VIP__Evento_____South_Carolina_vs_East_Carolina___NCAA_Football___Birmingham_Bowl_____14_00_1">
     <title>Próximamente | 14:00 | ◘ South Carolina vs East Carolina ◘ NCAA Football - Birmingham Bowl ◘</title>
