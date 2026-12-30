@@ -70115,6 +70115,9 @@
   <channel id="EVENTOS_VIP__Evento_____Cartagin_s_vs_Deportivo_Saprissa___Primera_Divisi_n_____21_00_1">
     <display-name>Evento | ◘ Cartaginés vs Deportivo Saprissa ◘ Primera División ◘ | 21:00</display-name>
   </channel>
+  <channel id="EVENTOS_VIP__Evento____Scottish_Premiership_St_Johnstone_vs_hearts___13_30_1">
+    <display-name>Evento | -Scottish Premiership-St Johnstone vs hearts | 13:30</display-name>
+  </channel>
   <channel id="EVENTOS_VIP__Evento_____Auburn_vs_Louisville___NCAA_Football___Gator_Bowl_____11_30_1">
     <display-name>Evento | ◘ Auburn vs Louisville ◘ NCAA Football - Gator Bowl ◘ | 11:30</display-name>
   </channel>
@@ -70435,6 +70438,15 @@
   </programme>
   <programme start="20261231060000" stop="20261231055959" channel="EVENTOS_VIP__Evento_____Cartagin_s_vs_Deportivo_Saprissa___Primera_Divisi_n_____21_00_1">
     <title>Finalizado | ◘ Cartaginés vs Deportivo Saprissa ◘ Primera División ◘</title>
+  </programme>
+  <programme start="20261230060000" stop="20261230193000" channel="EVENTOS_VIP__Evento____Scottish_Premiership_St_Johnstone_vs_hearts___13_30_1">
+    <title>Próximamente | 13:30 | -Scottish Premiership-St Johnstone vs hearts</title>
+  </programme>
+  <programme start="20261230193000" stop="20261230223000" channel="EVENTOS_VIP__Evento____Scottish_Premiership_St_Johnstone_vs_hearts___13_30_1">
+    <title>⌾ En vivo | 13:30 | -Scottish Premiership-St Johnstone vs hearts</title>
+  </programme>
+  <programme start="20261230223000" stop="20261231055959" channel="EVENTOS_VIP__Evento____Scottish_Premiership_St_Johnstone_vs_hearts___13_30_1">
+    <title>Finalizado | -Scottish Premiership-St Johnstone vs hearts</title>
   </programme>
   <programme start="20261230060000" stop="20261230173000" channel="EVENTOS_VIP__Evento_____Auburn_vs_Louisville___NCAA_Football___Gator_Bowl_____11_30_1">
     <title>Próximamente | 11:30 | ◘ Auburn vs Louisville ◘ NCAA Football - Gator Bowl ◘</title>
